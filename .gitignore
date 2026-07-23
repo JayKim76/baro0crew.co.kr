@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+node_modules_bak/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+sessions/
+
+# macOS
+.DS_Store
+
+# Build output
+dist/
+build/
+
+# Backup files
+*_bak
+*.bak
+package.json_bak
+package-lock.json_bak
+
+# Editor
+.vscode/
+.idea/
